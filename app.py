@@ -1,6 +1,3 @@
-# Indian_mutual_funds_analytics
-This is for analysis of mutual funds
-
 import streamlit as st
 import pandas as pd
 import numpy as np
